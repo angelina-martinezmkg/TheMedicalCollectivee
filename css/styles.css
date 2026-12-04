@@ -86,6 +86,16 @@ em { color: var(--green); font-weight: 400; }
 
 .collection { background: var(--lime); }
 .collection .section-index { border-color: #afbd9e; }
+.featured-guide { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); align-items: center; gap: clamp(1.25rem, 3vw, 3rem); margin-bottom: clamp(2.5rem, 6vw, 5rem); padding: clamp(.65rem, 1.6vw, 1.5rem); border: 1px solid #afbd9e; border-radius: 1.1rem; background: var(--paper); scroll-margin-top: 1.5rem; }
+.featured-guide-cover { width: 100%; height: auto; border-radius: .65rem; }
+.featured-guide-copy { padding: clamp(.4rem, 1.25vw, 1.1rem); }
+.featured-guide h3 { margin-block: .65rem .85rem; font-size: clamp(2rem, 4.2vw, 4.2rem); line-height: 1; letter-spacing: -.045em; }
+.featured-guide h3 em { display: block; }
+.featured-guide-description { max-width: 43ch; color: var(--muted); }
+.featured-guide-facts { display: flex; flex-wrap: wrap; gap: .65rem clamp(.85rem, 2vw, 1.8rem); margin-block: 1.15rem; padding-block: .65rem; border-block: 1px solid var(--line); }
+.featured-guide-facts div { display: flex; flex-direction: column-reverse; }
+.featured-guide-facts dt { color: var(--muted); font-size: .75rem; }
+.featured-guide-facts dd { margin: 0; font: 500 1.6rem/1.15 var(--serif); }
 .resource-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2.8vw, 2.35rem); }
 .resource-art { display: grid; place-items: center; aspect-ratio: 1.2; overflow: hidden; border-radius: .75rem; background-color: var(--art); background-image: radial-gradient(#1a2f2725 1px, transparent 1px); background-size: 14px 14px; }
 .resource-art--green { --art: #b6c8ad; --cover: #254235; --accent: #dae6c7; }
@@ -189,6 +199,7 @@ textarea { resize: vertical; }
   .paths { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .paths li:nth-child(3) { border-inline-start: 0; }
   .paths li:nth-child(n + 3) { border-top: 1px solid var(--line); }
+  .featured-guide { grid-template-columns: minmax(0, 1fr); }
   .resource-grid { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
   .resource-art { aspect-ratio: 1.45; }
   .guide { width: 41%; padding: 5% 4%; }
