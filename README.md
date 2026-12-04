@@ -28,7 +28,7 @@ the-medical-collectivee/
 │   ├── js/pages.js               ← Page-specific rendering
 │   ├── js/vendor/lenis.min.js    ← Smooth-scrolling library (MIT license)
 │   └── assets/
-│       ├── favicon.svg
+│       ├── brand-symbol.png
 │       ├── og-image.png          ← Image shown when your link is shared on social media
 │       └── products/             ← (create it) your product cover & preview images
 └── netlify/                      ← SERVER CODE (never sent to browsers)
