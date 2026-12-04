@@ -1,7 +1,8 @@
 # The Medical Collectivee — Website
 
-A premium, fully responsive storefront for digital healthcare education products.
-Plain HTML/CSS/JavaScript — **no build step, no npm install**. Deploys from GitHub to Netlify as-is.
+The current site is a static resource overview for healthcare students. It uses plain HTML, CSS, and JavaScript with no build step. Serve the repository root to preview it; on Netlify, the contact and newsletter forms use Netlify Forms.
+
+This repository does not contain the original product catalog, shop pages, or payment and delivery functions. The notes below describe the original storefront template and apply only if those files are restored.
 
 ---
 
